@@ -25,3 +25,8 @@ On a Debian-based distribution (e.g., Debian itself, Ubuntu or Raspian) you can 
       debuild -uc -us
 
 * After this you should find a newly build file with a name according to the following pattern `mr4b_<version>_all.deb` in the root folder of the repository. The `all` means that the package can be installed on all CPU architectures, since it only contains Bash scripts and no executable binaries.
+
+<br>
+
+When you have built the Debian package, then you can also build the [rpm](Build-RPM-file) file.
+
