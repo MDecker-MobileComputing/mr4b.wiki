@@ -1,1 +1,6 @@
-Welcome to the mr4b wiki!
+
+<br>
+
+Building installation packages: 
+* [deb](Build-Debian-package)
+* [rpm](Build-RPM-file)
